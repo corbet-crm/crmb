@@ -169,7 +169,7 @@ dependencies = [
 [[package]]
 name = "crm"
 version = "0.1.0"
-source = "git+https://git.corbet.ch/corbet-crm/crm.git?rev=8811f549ec8a689fd316179eb4481755fbd4506b#8811f549ec8a689fd316179eb4481755fbd4506b"
+source = "git+https://git.corbet.ch/corbet-crm/crm.git?rev=d8d6e2ac08257ebe5230d7f32fd2538214bd83dd#d8d6e2ac08257ebe5230d7f32fd2538214bd83dd"
 dependencies = [
  "getrandom 0.4.4",
  "serde",
