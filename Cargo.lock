@@ -125,7 +125,7 @@ dependencies = [
 [[package]]
 name = "cmll"
 version = "0.1.0"
-source = "git+https://git.corbet.ch/corbet-mail/cmll.git?rev=a885a7ea2a5fa09f3d07453324e2ac589e79e89a#a885a7ea2a5fa09f3d07453324e2ac589e79e89a"
+source = "git+https://git.corbet.ch/corbet-mail/cmll.git?rev=01794d2cb2f545bf031cdd845a8b0ff65bba36a2#01794d2cb2f545bf031cdd845a8b0ff65bba36a2"
 dependencies = [
  "base64",
  "httpdate",
@@ -169,7 +169,7 @@ dependencies = [
 [[package]]
 name = "crm"
 version = "0.1.0"
-source = "git+https://git.corbet.ch/corbet-crm/crm.git?rev=d8d6e2ac08257ebe5230d7f32fd2538214bd83dd#d8d6e2ac08257ebe5230d7f32fd2538214bd83dd"
+source = "git+https://git.corbet.ch/corbet-crm/crm.git?rev=a06796d2521af9273a5a8932415f28159e271a8a#a06796d2521af9273a5a8932415f28159e271a8a"
 dependencies = [
  "getrandom 0.4.4",
  "serde",
